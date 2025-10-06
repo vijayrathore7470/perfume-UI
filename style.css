@@ -1,0 +1,297 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 23px 32px;
+    color: white;
+}
+nav a{
+    color:white;
+    text-decoration: none;
+
+  
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu ul{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.menu ul li{
+    list-style: none;
+    padding: 0px 8px;
+}
+.logo h3 span{
+    color: red;
+    font-size: 10px;
+
+}
+.Home{
+    display: flex;
+    /*height: 112vh;*/
+}
+.Htext-area{
+    background-color:black;
+    width: 50%;
+    padding: 40px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 22px;
+    color: white;
+    
+}
+.Htext-area h2{
+    color: white;
+    font-weight: 350;
+    font-size: 45px;
+
+
+}
+.Himg-sec{
+    background-color: black;
+    width: 50%;
+    height: 140vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Himg-sec img{
+    border: 1px solid white;
+    width: 80%;
+    height: 70%;
+}
+.buttoms-img img{
+    height: 100px;
+    border: 1px solid white;
+}
+.buttons-btn1 button{
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 20px;
+}
+.second-H{
+    display: flex;
+    padding: 60px 0px;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.sec1{
+    background-color: ;
+    width: 28%;
+    height: 70vh; 
+    
+}
+.sec2{
+    width: 28%;
+    height: 70vh;
+    display: flex;
+    align-items: last baseline;
+    
+
+}
+.sec3{
+    font-size: 18px;
+    width: 28%;
+    height: 70vh;
+    padding: 25px 5px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.sec1 img{
+    width: 100%;
+    height: 80%;
+}
+.sec2 img{
+    width: 100%;
+    height:94%;
+}
+.buttons-btn2{
+    padding: 50px 5px;
+}
+.buttons-btn2 button{
+    padding: 10px 25px;
+
+}
+.third-sec{
+    background-image: url(./img/fogg.webp);
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: flex-end;
+    justify-content: end;
+}
+.Third-text{
+    display: flex;
+    justify-content:flex-end;
+    color: white;
+    padding:8px 50px ;
+}
+.Third-text img{
+    width: 8%;
+}
+.fourth-sec{
+    display: flex;
+    padding: 80px 60px;
+    justify-content: center;
+    align-items: center;
+    background-color: gainsboro;
+}
+.fourth-img{
+    width: 59%;
+    
+
+}
+.fourth-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 39%;
+    height: 40vh;
+    font-size:19px;
+}
+.parag{
+    background-color: white;
+    gap: 8px;
+    height: 15vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px 6px;
+}
+.fourth-text h1,h2{
+    font-weight: 100;
+    font-size: 35px;
+}
+.fourth-text h1 span{
+    font-weight:1000;
+
+}
+.parag p{
+    color: gray;
+}
+.fifth-sec{
+
+}
+.fifth-sec h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0px;
+}
+.fifth-imgs{
+   display: flex;
+   justify-content: space-between;
+   padding: 18px 20px;
+}
+.text-area2{
+    width: 100%;
+    height: 5vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0px;
+}
+.text-area2 button{
+    padding:15px 16px;
+    background-color: rgb(211, 183, 183);
+    border: none;
+    
+}
+.six-sec{
+    display: flex;
+    padding: 80px 60px;
+    justify-content: center;
+    align-items: center;
+}
+.img-six{
+    width: 50%; 
+    height: 70vh;
+
+}
+.img-six img{
+    width: 87%;
+    height: 100%;
+}
+.text-six{
+    width: 50%;
+    padding: 40px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 22px;
+    color: white;
+    height: 70vh;
+    color: black;
+}
+.text-six h3,p{
+    color: gray;
+}
+.buttons-btn6{
+    width: 45%;
+}
+.buttons-btn6 button{
+    padding: 12px 25px;
+}
+.end-sec{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    padding: 70px 200px;
+    height: 70vh;
+
+}
+.end-end{
+    display: flex;
+    justify-content: space-between;
+    height: 30vh;
+}
+.end-end ul {
+    padding: 8px;
+}
+.end-end ul li{
+    padding: 10px;
+    list-style: none;
+}
+.arrow {
+    border: solid rgb(255, 255, 255);
+    border-width: 0 3px 3px 0;
+    display: inline-block;
+    padding: 3px;
+}
+
+.down {
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+}
+
+.btn-section {
+    width: 19%;
+}
+
+.btn-section button {
+    color: white;
+    padding: 7px 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-section button:first-child {
+    background-color: rgb(0, 0, 0);
+    border: 1px solid white;
+}
